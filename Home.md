@@ -1,1 +1,1 @@
-Welcome to the brisberg.github.io wiki!
+Welcome to brisberg.github.io Wiki!
